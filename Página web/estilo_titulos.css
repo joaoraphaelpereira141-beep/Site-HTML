@@ -1,0 +1,20 @@
+body {
+    background-color: black; /* Cor de fundo */
+    font-family: 'Roboto', sans-serif; /* Fonte do texto */
+    color: whitesmoke ; /* Cor do texto */
+    margin: 20px; /* Margem da página */
+}
+.imagem-container {
+    display: flex;
+    justify-content: center; /* Alinha horizontalmente ao centro */
+    align-items: center; /* Alinha verticalmente ao centro */
+    gap: 10px; /* Espaçamento entre as imagens */
+}
+
+.imagem {
+    width: 60%; /* Defina a largura das imagens */
+    height: 60%; /* Mantém a proporção da imagem */
+    border-radius: 8px; /* Adiciona bordas arredondadas, opcional */
+}
+
+

@@ -1,0 +1,14 @@
+body {
+    background-color: black; /* Cor de fundo */
+    font-family: 'Roboto', sans-serif; /* Fonte do texto */
+    color: whitesmoke ; /* Cor do texto */
+    margin: 20px; /* Margem da página */
+}
+
+h1 {
+    color: midnightblue; /* Cor do título */
+}
+
+ol {
+    padding-left: 20px; /* Espaçamento à esquerda da lista */
+}
